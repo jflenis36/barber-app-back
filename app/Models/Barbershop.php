@@ -27,4 +27,14 @@ class Barbershop extends Model
     {
         return $this->hasMany(Client::class);
     }
+
+    public function services(): HasMany
+    {
+        return $this->hasMany(Service::class);
+    }
+
+    public function appointments(): HasMany
+    {
+        return $this->hasMany(Appointment::class);
+    }
 }
