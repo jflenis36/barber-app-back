@@ -8,4 +8,5 @@ Route::prefix('auth')->group(function (): void {
 
 Route::middleware('auth:sanctum')->group(function (): void {
     require __DIR__.'/api/clients.php';
+    require __DIR__.'/api/services.php';
 });
